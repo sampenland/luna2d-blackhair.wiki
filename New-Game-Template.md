@@ -28,7 +28,7 @@ Here is an example of a Game file:
 			g.sceneManager.addScene(myScene);
 			
 
-                   // Starts the game (on with the scene named "MyScene")
+                    // Starts the game (on with the scene named "MyScene")
 			g.beginSceneEngine("MyScene");
 			
 		}
@@ -40,3 +40,51 @@ Here is an example of a Game file:
 Here is an example of the scene file used above:
 
 
+
+	public class Sandbox extends Scene
+	{
+		public Sandbox(String name)
+		{
+			super(name);
+		}
+		
+		public void start()
+		{
+			Log.println("My Scene started.");
+			
+			Color textColor = ColorHandler.getColor("GrassGreen");
+			new TextDisplay(this, "[Q]uit", 200, 400, textColor, 1);
+			
+		}
+
+		public void end() 
+		{
+			Log.println("My Game Scene ended.");
+		}
+
+		public void update() 
+		{
+			if (this.isKeyPressed(KeyEvent.VK_Q))
+			{
+				this.endGame();
+			}
+		}
+
+		@Override
+		protected void onMouseClick(MouseEvent e) {
+			// TODO Auto-generated method stub
+			
+		}
+
+		@Override
+		protected void onMousePressed(MouseEvent e) {
+			// TODO Auto-generated method stub
+			
+		}
+
+		@Override
+		protected void onMouseReleased(MouseEvent e) {
+			// TODO Auto-generated method stub
+			
+		}
+	}
