@@ -7,9 +7,7 @@ A luna2d game requires two parts:
 
 Here is an example of a Game file:
 
-`
-
-public class MyGame extends Game 
+`public class MyGame extends Game 
 {	
 	public static final int WIDTH = 800;
 	public static final int HEIGHT = 640;
