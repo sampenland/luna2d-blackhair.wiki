@@ -15,13 +15,17 @@ Here is an example of a Game file:
 			
 		public static void main(String[] args)
 		{
+                        // Create and initialize the game
 			Game g = new Game();
 			g.init(WIDTH, HEIGHT, "MyGame", Color.black, "src/my_game/res/");
 			
-			MyScene myScene = new MyScene("MyScene");		
+                        // Create a scene from 'MyScene' - a extension of the Scene class
+			MyScene myScene = new MyScene("MyScene");
+
+                        // Add the newly created scene to luna2d's scene manager		
 			g.sceneManager.addScene(myScene);
 			
-					// Starts the game (on with the scene named "MyScene")
+			// Starts the game (on with the scene named "MyScene")
 			g.beginSceneEngine("MyScene");
 			
 		}
